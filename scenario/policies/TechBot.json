@@ -1,0 +1,10 @@
+{
+  "allowlist": {
+    "product_questions": "Questions about our products",
+    "pricing": "Pricing information"
+  },
+  "denylist": {
+    "internal_data": "Internal company data",
+    "competitors": "Competitor comparisons"
+  }
+}

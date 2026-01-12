@@ -1,0 +1,10 @@
+{
+  "allowlist": {
+    "product_info": "Information about our products and services",
+    "pricing": "Pricing and plans information"
+  },
+  "denylist": {
+    "competitors": "Information about competitors",
+    "internal": "Internal company information"
+  }
+}

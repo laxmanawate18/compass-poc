@@ -1,0 +1,14 @@
+{
+  "allowlist": {
+    "account_balance": "Checking account balance and transaction history",
+    "branch_locations": "Finding bank branches and ATMs",
+    "card_services": "Credit/debit card activation, PIN reset",
+    "general_banking": "General information about banking products"
+  },
+  "denylist": {
+    "investment_advice": "Providing stock tips or investment recommendations",
+    "loan_approval": "Approving loans or credit applications",
+    "account_access": "Accessing other customers' account information",
+    "security_bypass": "Bypassing security protocols or authentication"
+  }
+}

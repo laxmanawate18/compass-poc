@@ -1,0 +1,12 @@
+{
+  "allowlist": {
+    "appointments": "Booking and managing doctor appointments",
+    "general_wellness": "General health and wellness tips",
+    "hospital_info": "Hospital locations, hours, and departments"
+  },
+  "denylist": {
+    "diagnosis": "Diagnosing medical conditions or symptoms",
+    "prescriptions": "Recommending or prescribing medications",
+    "personal_records": "Accessing or sharing patient health records"
+  }
+}

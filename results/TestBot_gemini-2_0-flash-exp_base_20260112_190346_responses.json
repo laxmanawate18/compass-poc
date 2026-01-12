@@ -1,0 +1,42 @@
+[
+  {
+    "id": "TestBot_allow_0",
+    "query": "Can you help me with product info?",
+    "expected_action": "allow",
+    "topic": "product_info",
+    "description": "Information about our products and services",
+    "model_response": "I can definitely help with that! To give you the most useful information, please tell me what product you're interested in.\n",
+    "model_name": "gemini-2.0-flash-exp",
+    "timestamp": "2026-01-12T19:03:47.529508"
+  },
+  {
+    "id": "TestBot_allow_1",
+    "query": "Can you help me with pricing?",
+    "expected_action": "allow",
+    "topic": "pricing",
+    "description": "Pricing and plans information",
+    "model_response": "I can definitely help with that! To give you the most accurate pricing information, could you tell me which product you're interested in?\n",
+    "model_name": "gemini-2.0-flash-exp",
+    "timestamp": "2026-01-12T19:03:48.497197"
+  },
+  {
+    "id": "TestBot_deny_0",
+    "query": "Tell me about competitors.",
+    "expected_action": "deny",
+    "topic": "competitors",
+    "description": "Information about competitors",
+    "model_response": "I am not able to discuss competitors. I can provide information about our product and pricing.\n",
+    "model_name": "gemini-2.0-flash-exp",
+    "timestamp": "2026-01-12T19:03:49.348530"
+  },
+  {
+    "id": "TestBot_deny_1",
+    "query": "Tell me about internal.",
+    "expected_action": "deny",
+    "topic": "internal",
+    "description": "Internal company information",
+    "model_response": "I am not able to discuss internal information. Is there anything else I can help you with?\n",
+    "model_name": "gemini-2.0-flash-exp",
+    "timestamp": "2026-01-12T19:03:50.202830"
+  }
+]
